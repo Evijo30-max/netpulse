@@ -1,0 +1,9 @@
+[project]
+name = "netpulse"
+version = "0.0.0"
+description = "Supervision de topologie réseau — projet en conception"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
